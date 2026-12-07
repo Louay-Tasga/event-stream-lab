@@ -13,4 +13,4 @@
 
 This is a selective adaptation, not a sanitized export of the whole bot. Full source review of the three included modules, demo and tests found no network client, environment access, private key, real account identifier or trading path. Public files contain no original business constants. No package metadata from the private project was sent to an advisory service in phase 2.
 
-Ownership is not proven by genericity or secret scanning. Publication remains blocked until the owner approves the exact manifest and confirms rights to the adapted infrastructure. The independent candidate has no financial functions and is not a recommendation to operate a trading system.
+Ownership is not proven by genericity or secret scanning. The owner has explicitly approved this independent edition and confirmed rights to the adapted infrastructure. The independent candidate has no financial functions and is not a recommendation to operate a trading system.

@@ -2,7 +2,7 @@
 
 A small, dependency-free laboratory for event dispatch, bounded admission control and online statistics. It demonstrates selected engineering ideas extracted and adapted from a private TypeScript data-processing project. The public candidate uses native JavaScript modules so it runs directly on Node without a compiler or third-party packages.
 
-**Prepared locally; not published.** This folder retains its portfolio inventory name for continuity. The proposed independent repository name is `event-stream-lab`.
+**Independent public laboratory.** This repository contains only the reviewed generic components and synthetic demonstration.
 
 ## Scope
 
@@ -47,4 +47,4 @@ Welford updates count, mean and squared-deviation accumulator in O(1) space and 
 
 ## Provenance and release gate
 
-See [reviewed extraction](docs/EXTRACTION_REVIEW.md) for included/excluded responsibilities and [validation](docs/VALIDATION.md) for evidence. Generic adaptations still require ownership/license confirmation. No private Git history is included; this candidate must have its own reviewed source-only history if approved. `private: true` also blocks accidental npm publication. No license or GitHub publication is authorized by this preparation.
+See [reviewed extraction](docs/EXTRACTION_REVIEW.md) for included/excluded responsibilities and [validation](docs/VALIDATION.md) for evidence. The owner has confirmed publication rights for this independent edition. No private Git history is included; this repository starts with its own reviewed source-only history. `private: true` also blocks accidental npm publication. No code license has been applied.
